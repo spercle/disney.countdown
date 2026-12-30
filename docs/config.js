@@ -3,7 +3,7 @@
 // Orlando is -05:00 in winter (Nov to mid-March) and -04:00 in summer.
 window.COUNTDOWN = {
   // When you arrive at Disney, e.g. "2027-06-12T09:00:00-04:00"
-  disney: null,
+  disney: "2027-01-03T00:00:00-05:00",
 
   // The day you last saw them, e.g. "2026-11-28" (date only, counts whole days)
   lastSeen: null,
