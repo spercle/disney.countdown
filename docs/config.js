@@ -6,7 +6,7 @@ window.COUNTDOWN = {
   disney: "2027-01-03T00:00:00-05:00",
 
   // The day you last saw them, e.g. "2026-11-28" (date only, counts whole days)
-  lastSeen: null,
+  lastSeen: "2026-09-11",
 
   // Wording
   title: "until Walt Disney World",
