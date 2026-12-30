@@ -1,0 +1,15 @@
+// The only file you need to edit.
+// Format: YYYY-MM-DDTHH:MM:SS followed by the UTC offset.
+// Orlando is -05:00 in winter (Nov to mid-March) and -04:00 in summer.
+window.COUNTDOWN = {
+  // When you arrive at Disney, e.g. "2027-06-12T09:00:00-04:00"
+  disney: null,
+
+  // The day you last saw them, e.g. "2026-11-28" (date only, counts whole days)
+  lastSeen: null,
+
+  // Wording
+  title: "until Walt Disney World",
+  arrived: "We're here!",
+  sinceLabel: "since we saw them",
+};
