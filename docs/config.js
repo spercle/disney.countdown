@@ -9,7 +9,8 @@ window.COUNTDOWN = {
   lastSeen: "2026-09-11",
 
   // Wording
+  heading: "Days until we see the Rileys",
   title: "until Walt Disney World",
   arrived: "We're here!",
-  sinceLabel: "since we saw them",
+  sinceLabel: "since we were last together",
 };

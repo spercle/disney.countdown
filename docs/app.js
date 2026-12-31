@@ -49,6 +49,7 @@
       setCards("m", two(Math.floor(left / 60) % 60));
       setCards("s", two(left % 60));
       $("dayword").textContent = d === 1 ? "Day" : "Days";
+      $("heading").textContent = left ? cfg.heading || "" : "";
       $("title").textContent = left ? cfg.title : cfg.arrived;
     }
 
@@ -60,7 +61,7 @@
       const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
       const n = Math.max(0, Math.round((today - Date.UTC(+seen[1], seen[2] - 1, +seen[3])) / DAY));
       setCards("since", days(n));
-      $("sinceword").textContent = n === 1 ? "day" : "days";
+      $("sinceword").textContent = n === 1 ? "Day" : "Days";
       $("sincelabel").textContent = cfg.sinceLabel;
     }
     setTimeout(tick, 1000 - (Date.now() % 1000) + 5);
@@ -75,7 +76,7 @@
   const star = (x, y, s, delay) => `<svg class="star" style="left:${x}%;top:${y}%;--d:${delay}s" width="1" height="1"><path fill="#e9feff" d="M0 ${-s}L${s * 0.2} ${-s * 0.2}L${s * 0.7} 0L${s * 0.2} ${s * 0.2}L0 ${s}L${-s * 0.2} ${s * 0.2}L${-s * 0.7} 0L${-s * 0.2} ${-s * 0.2}Z"/></svg>`;
   $("sky").innerHTML =
     burst(15, 54, 36, "#d6fbfd", 0, 9) + burst(85, 52, 42, "#d6fbfd", 1.7, 10) + burst(70, 47, 24, "#a9dfe4", 3.1, 8) +
-    star(8, 45, 9, 0) + star(32, 48, 7, 1.2) + star(93, 44, 8, 2) + star(6, 64, 7, 0.6) + star(94, 63, 8, 2.6) + star(50, 2.2, 7, 1.6);
+    star(8, 45, 9, 0) + star(32, 48, 7, 1.2) + star(93, 44, 8, 2) + star(6, 64, 7, 0.6) + star(94, 63, 8, 2.6);
 
   tick();
 })();
